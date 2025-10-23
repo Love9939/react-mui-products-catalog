@@ -1,0 +1,145 @@
+{
+  "totalResults": 20,
+  "products": [
+    {
+      "id": "p1",
+      "name": "Kolorr Royal Pedal Bin Large",
+      "category": "Household Needs",
+      "price": 1027,
+      "image": "https://via.placeholder.com/80?text=Bin"
+    },
+    {
+      "id": "p2",
+      "name": "RTN Deluxe Bucket 18L",
+      "category": "Household Needs",
+      "price": 381,
+      "image": "https://via.placeholder.com/80?text=Bucket"
+    },
+    {
+      "id": "p3",
+      "name": "RN Super Saver Mug 1000ML",
+      "category": "Cleaning & Household",
+      "price": 43,
+      "image": "https://via.placeholder.com/80?text=Mug"
+    },
+    {
+      "id": "p4",
+      "name": "RTN Royal Tub No:1",
+      "category": "Household Needs",
+      "price": 446,
+      "image": "https://via.placeholder.com/80?text=Tub"
+    },
+    {
+      "id": "p5",
+      "name": "RN Super Saver Bucket 25L SM C",
+      "category": "Cleaning & Household",
+      "price": 400,
+      "image": "https://via.placeholder.com/80?text=Bucket"
+    },
+    {
+      "id": "p6",
+      "name": "Ratan Frosty Bucket 20L",
+      "category": "Home Needs",
+      "price": 301,
+      "image": "https://via.placeholder.com/80?text=Bucket"
+    },
+    {
+      "id": "p7",
+      "name": "RTN M Mug 1.5L Polka",
+      "category": "Household Needs",
+      "price": 46,
+      "image": "https://via.placeholder.com/80?text=Mug"
+    },
+    {
+      "id": "p8",
+      "name": "RTN Nova Mug 1L",
+      "category": "Household Needs",
+      "price": 54,
+      "image": "https://via.placeholder.com/80?text=Mug"
+    },
+    {
+      "id": "p9",
+      "name": "RN Jio Square Cutlery Holder",
+      "category": "Kitchen, Garden & Pets",
+      "price": 122,
+      "image": "https://via.placeholder.com/80?text=Holder"
+    },
+    {
+      "id": "p10",
+      "name": "RN Savr Bucket PTD Polka 5L",
+      "category": "Household Needs",
+      "price": 130,
+      "image": "https://via.placeholder.com/80?text=Bucket"
+    },
+    {
+      "id": "p11",
+      "name": "RN Basin No:16",
+      "category": "Household Needs",
+      "price": 232,
+      "image": "https://via.placeholder.com/80?text=Basin"
+    },
+    {
+      "id": "p12",
+      "name": "Kolorr Pedal Bin Small 12L",
+      "category": "Household Needs",
+      "price": 220,
+      "image": "https://via.placeholder.com/80?text=Bin"
+    },
+    {
+      "id": "p13",
+      "name": "Plastic Storage Container Set of 6",
+      "category": "Kitchen, Garden & Pets",
+      "price": 560,
+      "image": "https://via.placeholder.com/80?text=Container"
+    },
+    {
+      "id": "p14",
+      "name": "Fresh Apples 1kg",
+      "category": "Fresh Fruits",
+      "price": 160,
+      "image": "https://via.placeholder.com/80?text=Apples"
+    },
+    {
+      "id": "p15",
+      "name": "Fresh Tomatoes 1kg",
+      "category": "Fresh Vegetables",
+      "price": 55,
+      "image": "https://via.placeholder.com/80?text=Tomatoes"
+    },
+    {
+      "id": "p16",
+      "name": "Organic Honey 500ml",
+      "category": "Organic",
+      "price": 250,
+      "image": "https://via.placeholder.com/80?text=Honey"
+    },
+    {
+      "id": "p17",
+      "name": "Packaged Cashews 250g",
+      "category": "Packaged Food",
+      "price": 480,
+      "image": "https://via.placeholder.com/80?text=Cashews"
+    },
+    {
+      "id": "p18",
+      "name": "Ratan Frosty Bin 15L",
+      "category": "Home Needs",
+      "price": 210,
+      "image": "https://via.placeholder.com/80?text=Bin"
+    },
+    {
+      "id": "p19",
+      "name": "Kitchen Plastic Bowl Set of 3",
+      "category": "Kitchen, Garden & Pets",
+      "price": 340,
+      "image": "https://via.placeholder.com/80?text=Bowl"
+    },
+    {
+      "id": "p20",
+      "name": "RTN Deluxe Tub Large",
+      "category": "Household Needs",
+      "price": 560,
+      "image": "https://via.placeholder.com/80?text=Tub"
+    }
+  ]
+}
