@@ -1,13 +1,8 @@
 import axios from "axios";
 
 const API_BASE = "/cms/products";
-const MOCK_URL = "/mockProducts.json"; // fallback mock data file (place it in /public)
+const MOCK_URL = "/mockProducts.json";
 
-/**
- * Fetch product list
- * - Tries the live API first
- * - Falls back to mock data if the API returns an error (e.g., 401, network issue)
- */
 export async function fetchProducts({
   page = 1,
   pageSize = 20,
@@ -24,7 +19,6 @@ export async function fetchProducts({
   const url = `${API_BASE}?${params.toString()}`;
 
   try {
-    // Try real API call
     const res = await axios.get(url);
     const data = res.data;
 
@@ -86,7 +80,6 @@ export async function fetchProducts({
       error.message
     );
 
-    // Load local mock data from /public/mockProducts.json
     const res = await fetch(MOCK_URL);
     const data = await res.json();
 
@@ -111,11 +104,6 @@ export async function fetchProducts({
   }
 }
 
-/**
- * Fetch a single product by ID
- * - Tries the API first
- * - Falls back to mock data
- */
 export async function fetchProductById(id) {
   try {
     const res = await axios.get(`${API_BASE}/${id}`);
